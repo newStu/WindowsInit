@@ -1,0 +1,6 @@
+envs_dirs:
+  - D:\conda\envs
+pkgs_dirs:
+  - D:\conda\pkgs
+show_channel_urls: true
+ssl_verify: true
